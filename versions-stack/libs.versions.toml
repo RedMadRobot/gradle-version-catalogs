@@ -45,7 +45,7 @@ securityCryptoDatastore = "1.1.1-beta03"
 tink = "1.23.0"
 
 # DI
-dagger = "2.60.1"
+dagger = "2.61"
 javax-inject = "1"
 
 # Test
